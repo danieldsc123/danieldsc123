@@ -42,6 +42,12 @@ Criei uma API para estimar o custo mensal de sustentação de workflows. A aplic
 
 **Python · FastAPI · SQLite · Pytest · Docker**
 
+### [Agent Smith](https://github.com/danieldsc123/Agent-Smith) · Agente de programação em desenvolvimento
+
+Na 42 São Paulo, estou desenvolvendo em dupla um agente de IA para escrever funções em Python e corrigir bugs em repositórios. Já implementamos um ambiente interativo que executa código em um processo separado no Linux, com limites de tempo, memória e volume de saída.
+
+**Python · Linux · Sandbox · MBPP · SWE-bench**
+
 ### [RAG Against the Machine](https://github.com/danieldsc123/42-core-rag-against-the-machine) · Busca em código e documentação
 
 Construí um sistema local que busca trechos do repositório do vLLM e os usa para responder perguntas com o modelo Qwen. Nos conjuntos públicos de avaliação, a busca com BM25 atingiu **Recall@5 de 84,85% em código e 84,00% em documentação**.
