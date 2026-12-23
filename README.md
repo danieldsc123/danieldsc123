@@ -28,6 +28,28 @@ Antes da tecnologia, construí minha trajetória no futebol profissional, experi
 
 ---
 
+# 📌 Projetos em destaque
+
+### [RotaCerta](https://github.com/danieldsc123/rotacerta-integration) · Sincronização de entregas
+
+Desenvolvi um coletor que sincroniza entregas de um portal sem API pública documentada com uma base PostgreSQL. A carga incremental usa o código de rastreio para evitar duplicatas. Se o portal sair do ar, a equipe ainda pode consultar os dados já coletados.
+
+**Python · Playwright · PostgreSQL · FastAPI · React · Docker Compose**
+
+### [Simulador de Custos de Workflows](https://github.com/danieldsc123/Simulador-de-custos-de-workflows) · Estimativa de custos mensais
+
+Criei uma API para estimar o custo mensal de sustentação de workflows. A aplicação salva o histórico das simulações e permite exportar os resultados em CSV. A versão pública usa valores fictícios.
+
+**Python · FastAPI · SQLite · Pytest · Docker**
+
+### [RAG Against the Machine](https://github.com/danieldsc123/42-core-rag-against-the-machine) · Busca em código e documentação
+
+Construí um sistema local que busca trechos do repositório do vLLM e os usa para responder perguntas com o modelo Qwen. Nos conjuntos públicos de avaliação, a busca com BM25 atingiu **Recall@5 de 84,85% em código e 84,00% em documentação**.
+
+**Python · BM25 · PyTorch · Qwen**
+
+---
+
 # 🚀 Tech Stack
 
 ### Linguagens
@@ -40,7 +62,7 @@ Antes da tecnologia, construí minha trajetória no futebol profissional, experi
 ### Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,linux"/>
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,docker,git,github,linux"/>
 </p>
 
 ### Data Engineering
@@ -52,38 +74,18 @@ Antes da tecnologia, construí minha trajetória no futebol profissional, experi
 
 ---
 
-# 📌 Projeto em Destaque
+# ⭐ Outros projetos de backend
 
-## 💰 Simulador de Custos de Sustentação de Workflows
-
-Aplicação backend desenvolvida para simular custos de sustentação de workflows corporativos, oferecendo API REST, persistência de dados, histórico de simulações, exportação CSV, testes automatizados e containerização com Docker.
-
-### Tecnologias
-
-* FastAPI
-* SQLite
-* Docker
-* Pytest
-
-🔗 **Repositório**
-
-https://github.com/danieldsc123/Simulador-de-custos-de-workflows
-
----
-
-# ⭐ Projetos profissionais
-
-| Projeto | Foco |
+| Projeto | O que faz |
 |---|---|
-| [Simulador de Custos de Workflows](https://github.com/danieldsc123/Simulador-de-custos-de-workflows) | FastAPI, persistência, testes e Docker |
-| [b2bflow Python Challenge](https://github.com/danieldsc123/b2bflow-python-challenge) | Integração de APIs com Python, Supabase e Z-API |
-| [Client Management API](https://github.com/danieldsc123/backend-client-management) | Backend, clientes e webhooks |
+| [b2bflow Python Challenge](https://github.com/danieldsc123/b2bflow-python-challenge) | Consulta contatos no Supabase e envia mensagens personalizadas pela Z-API com Python. |
+| [Client Management API](https://github.com/danieldsc123/backend-client-management) | Gerencia clientes, processa webhooks e simula uma integração com o Pipefy via GraphQL. |
 
 ---
 
 # 🎓 Formação 42 São Paulo
 
-Minha formação está separada em duas etapas: **42 ZIP**, iniciada em 2024, e **Common Core novo**, retomado em 2026. Os repositórios usam prefixos para facilitar a navegação:
+Comecei a **42 ZIP** em 2024 e retomei minha formação em 2026 com o **novo Common Core**. A tabela mostra os principais prefixos que uso para organizar os repositórios.
 
 | Prefixo | Grupo |
 |---|---|
@@ -107,20 +109,24 @@ Minha formação está separada em duas etapas: **42 ZIP**, iniciada em 2024, e 
 | Python 00–05 | [00](https://github.com/danieldsc123/42-core-python-00) · [01](https://github.com/danieldsc123/42-core-python-01) · [02](https://github.com/danieldsc123/42-core-python-02) · [03](https://github.com/danieldsc123/42-core-python-03) · [04](https://github.com/danieldsc123/42-core-python-04) · [05](https://github.com/danieldsc123/42-core-python-05) |
 | Python 06–10 | [06](https://github.com/danieldsc123/42-core-python-06) · [07](https://github.com/danieldsc123/42-core-python-07) · [08](https://github.com/danieldsc123/42-core-python-08) · [09](https://github.com/danieldsc123/42-core-python-09) · [10](https://github.com/danieldsc123/42-core-python-10) |
 | Algoritmos e concorrência | [A-Maze-ing](https://github.com/danieldsc123/42-core-a-maze-ing) · [Codexion](https://github.com/danieldsc123/42-core-codexion) · [Fly-in](https://github.com/danieldsc123/42-core-fly-in) |
-| Inteligência artificial | [Call Me Maybe](https://github.com/danieldsc123/42-core-call-me-maybe) |
+| Inteligência artificial | [Call Me Maybe](https://github.com/danieldsc123/42-core-call-me-maybe) · [RAG Against the Machine](https://github.com/danieldsc123/42-core-rag-against-the-machine) |
+| Agentes de código | [Agent Smith](https://github.com/danieldsc123/Agent-Smith) · Projeto em dupla **em desenvolvimento**. A versão atual inclui um ambiente restrito para executar trechos de Python. |
+| Redes | [NetPractice](https://github.com/danieldsc123/42-core-NetPractice) · Dez exercícios de configuração de endereços IPv4, sub-redes e rotas. |
+| Infraestrutura | [Inception](https://github.com/danieldsc123/Inception) · Nginx, WordPress e MariaDB em contêineres separados com Docker Compose. |
+| Jogos em Python | [Pac-Man](https://github.com/danieldsc123/pacmain) · Projeto em dupla com geração de labirintos e pontuações salvas em disco. |
 
 ### Preparação e estudos
 
 | Grupo | Repositórios públicos |
 |---|---|
 | Piscine | [Rush 01](https://github.com/danieldsc123/42-piscine-rush-01) |
-| Exames | [Questões e exercícios](https://github.com/danieldsc123/42-estudos-questoes) |
+| Exames | [Questões e exercícios](https://github.com/danieldsc123/42-estudos-questoes) · [Exam 03](https://github.com/danieldsc123/42-estudos-exam-03) · [Exam 04](https://github.com/danieldsc123/exam-4) |
 
 ### Projetos com classificação de currículo em revisão
 
 [ft_printf](https://github.com/danieldsc123/printf_42) · [push_swap — colaboração](https://github.com/danieldsc123/push_swap-42)
 
-Os grupos acima organizam o portfólio por tema; não representam equivalências oficiais de nível nem comprovam aprovação acadêmica. O índice público lista somente repositórios públicos.
+Este índice reúne apenas repositórios públicos. A organização por tema não indica equivalência de nível ou aprovação acadêmica.
 
 ---
 
